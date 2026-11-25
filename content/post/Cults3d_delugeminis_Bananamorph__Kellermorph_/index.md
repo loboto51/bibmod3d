@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > delugeminis > Bananamorph__Kellermorph_ [non dl]"
+title: "[GRATUIT] Cults3d > delugeminis > Bananamorph__Kellermorph_ [dl]"
 date: "2023-07-21T03:23:20Z"
 toc: true
 image: "thumbs_-_bananamorph-kellermorph_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "HUMAINS Humains-divers-pour-kitbash"
 - "15mm HUMAINS Humains-divers-pour-kitbash"
 - "28mm HUMAINS Humains-divers-pour-kitbash"
-- "NONDL"
-- "15mm NONDL"
-- "28mm NONDL"
-- "15mm 28mm NONDL"
-- "HUMAINS NONDL"
-- "15mm HUMAINS NONDL"
-- "28mm HUMAINS NONDL"
-- "Humains-divers-pour-kitbash NONDL"
-- "15mm Humains-divers-pour-kitbash NONDL"
-- "28mm Humains-divers-pour-kitbash NONDL"
-- "HUMAINS Humains-divers-pour-kitbash NONDL"
 - "SUP"
 - "15mm SUP"
 - "28mm SUP"
@@ -42,11 +31,6 @@ tags:
 - "15mm Humains-divers-pour-kitbash SUP"
 - "28mm Humains-divers-pour-kitbash SUP"
 - "HUMAINS Humains-divers-pour-kitbash SUP"
-- "NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "HUMAINS NONDL SUP"
-- "Humains-divers-pour-kitbash NONDL SUP"
 - "15mm"
 - "28mm"
 - "15mm 28mm"
@@ -88,28 +72,6 @@ tags:
 - "28mm Bits Builders"
 - "HUMAINS Bits Builders"
 - "Tissus-pour-kitbash Bits Builders"
-- "NONDL"
-- "15mm NONDL"
-- "28mm NONDL"
-- "15mm 28mm NONDL"
-- "HUMAINS NONDL"
-- "15mm HUMAINS NONDL"
-- "28mm HUMAINS NONDL"
-- "Tissus-pour-kitbash NONDL"
-- "15mm Tissus-pour-kitbash NONDL"
-- "28mm Tissus-pour-kitbash NONDL"
-- "HUMAINS Tissus-pour-kitbash NONDL"
-- "Bits NONDL"
-- "15mm Bits NONDL"
-- "28mm Bits NONDL"
-- "HUMAINS Bits NONDL"
-- "Tissus-pour-kitbash Bits NONDL"
-- "Builders NONDL"
-- "15mm Builders NONDL"
-- "28mm Builders NONDL"
-- "HUMAINS Builders NONDL"
-- "Tissus-pour-kitbash Builders NONDL"
-- "Bits Builders NONDL"
 - "SUP"
 - "15mm SUP"
 - "28mm SUP"
@@ -132,13 +94,6 @@ tags:
 - "HUMAINS Builders SUP"
 - "Tissus-pour-kitbash Builders SUP"
 - "Bits Builders SUP"
-- "NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "HUMAINS NONDL SUP"
-- "Tissus-pour-kitbash NONDL SUP"
-- "Bits NONDL SUP"
-- "Builders NONDL SUP"
 - "15mm"
 - "28mm"
 - "15mm 28mm"
@@ -180,28 +135,6 @@ tags:
 - "28mm Necromunda-gangs 40k-gangs"
 - "IMP Necromunda-gangs 40k-gangs"
 - "HUMAINS Necromunda-gangs 40k-gangs"
-- "NONDL"
-- "15mm NONDL"
-- "28mm NONDL"
-- "15mm 28mm NONDL"
-- "IMP NONDL"
-- "15mm IMP NONDL"
-- "28mm IMP NONDL"
-- "HUMAINS NONDL"
-- "15mm HUMAINS NONDL"
-- "28mm HUMAINS NONDL"
-- "IMP HUMAINS NONDL"
-- "Necromunda-gangs NONDL"
-- "15mm Necromunda-gangs NONDL"
-- "28mm Necromunda-gangs NONDL"
-- "IMP Necromunda-gangs NONDL"
-- "HUMAINS Necromunda-gangs NONDL"
-- "40k-gangs NONDL"
-- "15mm 40k-gangs NONDL"
-- "28mm 40k-gangs NONDL"
-- "IMP 40k-gangs NONDL"
-- "HUMAINS 40k-gangs NONDL"
-- "Necromunda-gangs 40k-gangs NONDL"
 - "SUP"
 - "15mm SUP"
 - "28mm SUP"
@@ -224,17 +157,12 @@ tags:
 - "IMP 40k-gangs SUP"
 - "HUMAINS 40k-gangs SUP"
 - "Necromunda-gangs 40k-gangs SUP"
-- "NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "IMP NONDL SUP"
-- "HUMAINS NONDL SUP"
-- "Necromunda-gangs NONDL SUP"
-- "40k-gangs NONDL SUP"
 
 ---
 
 ![](<thumbs_-_bananamorph-kellermorph_-_Images_1.avif> "thumbs_-_bananamorph-kellermorph_-_Images_1.avif")
+
+  ![](<thumbs_-_bananamorph-kellermorph_-_ImagesSTL_1.avif> "thumbs_-_bananamorph-kellermorph_-_ImagesSTL_1.avif")
 
   
 
@@ -253,9 +181,9 @@ Collections :
 
 Collections pour tags :
 
-- 15mm 28mm HUMAINS Humains-divers-pour-kitbash NONDL SUP
-- 15mm 28mm HUMAINS Tissus-pour-kitbash Bits Builders NONDL SUP
-- 15mm 28mm IMP HUMAINS Necromunda-gangs 40k-gangs NONDL SUP
+- 15mm 28mm HUMAINS Humains-divers-pour-kitbash  SUP
+- 15mm 28mm HUMAINS Tissus-pour-kitbash Bits Builders  SUP
+- 15mm 28mm IMP HUMAINS Necromunda-gangs 40k-gangs  SUP
 
 
 Description :
@@ -273,7 +201,11 @@ This design is a parody of the original work, and protected under fair-dealing (
 Justification du tag SUP :
 
 This miniature is scaled for everyone's favourite 28mm game and comes pre-supported and test-printed.
-
+ImagesSTL_-_bananamorph-kellermorph-c9258ce7fb4f5abc50fe20230721-120395-mv7eg6_zip_unpack_delugeminis_bananamorph-kellermorph-c9258ce7fb4f5abc50fe_Bananamorph_unsupported_zip_unpack_Body_stl_.jpg
+ImagesSTL_-_bananamorph-kellermorph-c9258ce7fb4f5abc50fe20230721-120395-mv7eg6_zip_unpack_delugeminis_bananamorph-kellermorph-c9258ce7fb4f5abc50fe_Bananamorph_unsupported_zip_unpack_Cloak_stl_.jpg
+ImagesSTL_-_bananamorph-kellermorph-c9258ce7fb4f5abc50fe20230721-120395-mv7eg6_zip_unpack_delugeminis_bananamorph-kellermorph-c9258ce7fb4f5abc50fe_Bananamorph_unsupported_zip_unpack_Head_stl_.jpg
+ImagesSTL_-_bananamorph-kellermorph-c9258ce7fb4f5abc50fe20230721-120395-mv7eg6_zip_unpack_delugeminis_bananamorph-kellermorph-c9258ce7fb4f5abc50fe_Bananamorph_unsupported_zip_unpack_Left_Arm_carrot_stl_.jpg
+ImagesSTL_-_bananamorph-kellermorph-c9258ce7fb4f5abc50fe20230721-120395-mv7eg6_zip_unpack_delugeminis_bananamorph-kellermorph-c9258ce7fb4f5abc50fe_Bananamorph_unsupported_zip_unpack_right_arm_banana_stl_.jpg
 
 
 

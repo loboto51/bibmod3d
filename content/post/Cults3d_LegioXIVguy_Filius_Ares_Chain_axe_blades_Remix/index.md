@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > LegioXIVguy > Filius_Ares_Chain_axe_blades_Remix [non dl]"
+title: "[GRATUIT] Cults3d > LegioXIVguy > Filius_Ares_Chain_axe_blades_Remix [dl]"
 date: "2024-10-04T11:33:07Z"
 toc: true
 image: "thumbs_-_filius-ares-chain-axes-remix_-_Images_1.avif"
@@ -69,35 +69,6 @@ tags:
 - "SM30K Bits Builders"
 - "SMI Bits Builders"
 - "SMC Bits Builders"
-- "NONDL"
-- "15mm NONDL"
-- "28mm NONDL"
-- "15mm 28mm NONDL"
-- "SM30K NONDL"
-- "15mm SM30K NONDL"
-- "28mm SM30K NONDL"
-- "SMI NONDL"
-- "15mm SMI NONDL"
-- "28mm SMI NONDL"
-- "SM30K SMI NONDL"
-- "SMC NONDL"
-- "15mm SMC NONDL"
-- "28mm SMC NONDL"
-- "SM30K SMC NONDL"
-- "SMI SMC NONDL"
-- "Bits NONDL"
-- "15mm Bits NONDL"
-- "28mm Bits NONDL"
-- "SM30K Bits NONDL"
-- "SMI Bits NONDL"
-- "SMC Bits NONDL"
-- "Builders NONDL"
-- "15mm Builders NONDL"
-- "28mm Builders NONDL"
-- "SM30K Builders NONDL"
-- "SMI Builders NONDL"
-- "SMC Builders NONDL"
-- "Bits Builders NONDL"
 - "SUP"
 - "15mm SUP"
 - "28mm SUP"
@@ -127,14 +98,6 @@ tags:
 - "SMI Builders SUP"
 - "SMC Builders SUP"
 - "Bits Builders SUP"
-- "NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "SM30K NONDL SUP"
-- "SMI NONDL SUP"
-- "SMC NONDL SUP"
-- "Bits NONDL SUP"
-- "Builders NONDL SUP"
 - "28mm"
 - "IMP"
 - "28mm IMP"
@@ -198,35 +161,6 @@ tags:
 - "HUMAINS Bits Builders"
 - "ORKS Bits Builders"
 - "40k-armes-diverses Bits Builders"
-- "NONDL"
-- "28mm NONDL"
-- "IMP NONDL"
-- "28mm IMP NONDL"
-- "HUMAINS NONDL"
-- "28mm HUMAINS NONDL"
-- "IMP HUMAINS NONDL"
-- "ORKS NONDL"
-- "28mm ORKS NONDL"
-- "IMP ORKS NONDL"
-- "HUMAINS ORKS NONDL"
-- "40k-armes-diverses NONDL"
-- "28mm 40k-armes-diverses NONDL"
-- "IMP 40k-armes-diverses NONDL"
-- "HUMAINS 40k-armes-diverses NONDL"
-- "ORKS 40k-armes-diverses NONDL"
-- "Bits NONDL"
-- "28mm Bits NONDL"
-- "IMP Bits NONDL"
-- "HUMAINS Bits NONDL"
-- "ORKS Bits NONDL"
-- "40k-armes-diverses Bits NONDL"
-- "Builders NONDL"
-- "28mm Builders NONDL"
-- "IMP Builders NONDL"
-- "HUMAINS Builders NONDL"
-- "ORKS Builders NONDL"
-- "40k-armes-diverses Builders NONDL"
-- "Bits Builders NONDL"
 - "SUP"
 - "28mm SUP"
 - "IMP SUP"
@@ -256,18 +190,12 @@ tags:
 - "ORKS Builders SUP"
 - "40k-armes-diverses Builders SUP"
 - "Bits Builders SUP"
-- "NONDL SUP"
-- "28mm NONDL SUP"
-- "IMP NONDL SUP"
-- "HUMAINS NONDL SUP"
-- "ORKS NONDL SUP"
-- "40k-armes-diverses NONDL SUP"
-- "Bits NONDL SUP"
-- "Builders NONDL SUP"
 
 ---
 
 ![](<thumbs_-_filius-ares-chain-axes-remix_-_Images_1.avif> "thumbs_-_filius-ares-chain-axes-remix_-_Images_1.avif")
+
+  ![](<thumbs_-_filius-ares-chain-axes-remix_-_ImagesSTL_1.avif> "thumbs_-_filius-ares-chain-axes-remix_-_ImagesSTL_1.avif")
 
   
 
@@ -285,8 +213,8 @@ Collections :
 
 Collections pour tags :
 
-- 15mm 28mm SM30K SMI SMC Bits Builders NONDL SUP
-- 28mm IMP HUMAINS ORKS 40k-armes-diverses Bits Builders NONDL SUP
+- 15mm 28mm SM30K SMI SMC Bits Builders  SUP
+- 28mm IMP HUMAINS ORKS 40k-armes-diverses Bits Builders  SUP
 
 
 Description :
@@ -305,7 +233,10 @@ I've added supported files just in case. Small hollow bits are fiddly, so take s
 Justification du tag SUP :
 
 I've added supported files just in case. Small hollow bits are fiddly, so take special care when cleaning them up as they can form resin and cleaner traps and the bit will be ruined.
-
+ImagesSTL_-_Phobos_Chainaxe_hollow_zip_unpack_chainaxe_hollow_axehead_supported_stl_.jpg
+ImagesSTL_-_Phobos_Chainaxe_hollow_zip_unpack_chainaxe_hollow_hand1_supported_stl_.jpg
+ImagesSTL_-_Phobos_Chainaxe_hollow_zip_unpack_chainaxe_hollow_hand2_supported_stl_.jpg
+ImagesSTL_-_Phobos_Chainaxe_hollow_zip_unpack_chainaxe_hollow_handle_supported_stl_.jpg
 
 
 

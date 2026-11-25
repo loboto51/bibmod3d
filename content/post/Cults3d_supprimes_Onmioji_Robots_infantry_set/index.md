@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d_supprimes > Onmioji > Robots_infantry_set [non dl]"
+title: "[GRATUIT] Cults3d_supprimes > Onmioji > Robots_infantry_set [dl]"
 date: "2022-09-11T23:03:01Z"
 toc: true
 image: "thumbs_-_robots-infantry-set_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "NEC Necrons-tactiques"
 - "epic NEC Necrons-tactiques"
 - "infanterie NEC Necrons-tactiques"
-- "NONDL"
-- "epic NONDL"
-- "infanterie NONDL"
-- "epic infanterie NONDL"
-- "NEC NONDL"
-- "epic NEC NONDL"
-- "infanterie NEC NONDL"
-- "Necrons-tactiques NONDL"
-- "epic Necrons-tactiques NONDL"
-- "infanterie Necrons-tactiques NONDL"
-- "NEC Necrons-tactiques NONDL"
 - "NONSUP"
 - "epic NONSUP"
 - "infanterie NONSUP"
@@ -42,15 +31,12 @@ tags:
 - "epic Necrons-tactiques NONSUP"
 - "infanterie Necrons-tactiques NONSUP"
 - "NEC Necrons-tactiques NONSUP"
-- "NONDL NONSUP"
-- "epic NONDL NONSUP"
-- "infanterie NONDL NONSUP"
-- "NEC NONDL NONSUP"
-- "Necrons-tactiques NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_robots-infantry-set_-_Images_1.avif> "thumbs_-_robots-infantry-set_-_Images_1.avif")
+
+  ![](<thumbs_-_robots-infantry-set_-_ImagesSTL_1.avif> "thumbs_-_robots-infantry-set_-_ImagesSTL_1.avif")
 
   
 
@@ -67,7 +53,7 @@ Collections :
 
 Collections pour tags :
 
-- epic infanterie NEC Necrons-tactiques NONDL NONSUP
+- epic infanterie NEC Necrons-tactiques  NONSUP
 
 
 Description :
