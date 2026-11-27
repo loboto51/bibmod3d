@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > HivemindMinis > Lancet_Droid_Freebie [non dl]"
+title: "[GRATUIT] Cults3d > HivemindMinis > Lancet_Droid_Freebie [dl]"
 date: "2022-06-07T03:25:01Z"
 toc: true
 image: "thumbs_-_lancet-droid-freebie_-_Images_1.avif"
@@ -69,35 +69,6 @@ tags:
 - "28mm ORKS Robots-vehicules-civils"
 - "AM ORKS Robots-vehicules-civils"
 - "SFDIV ORKS Robots-vehicules-civils"
-- "NONDL"
-- "epic NONDL"
-- "15mm NONDL"
-- "epic 15mm NONDL"
-- "28mm NONDL"
-- "epic 28mm NONDL"
-- "15mm 28mm NONDL"
-- "AM NONDL"
-- "epic AM NONDL"
-- "15mm AM NONDL"
-- "28mm AM NONDL"
-- "SFDIV NONDL"
-- "epic SFDIV NONDL"
-- "15mm SFDIV NONDL"
-- "28mm SFDIV NONDL"
-- "AM SFDIV NONDL"
-- "ORKS NONDL"
-- "epic ORKS NONDL"
-- "15mm ORKS NONDL"
-- "28mm ORKS NONDL"
-- "AM ORKS NONDL"
-- "SFDIV ORKS NONDL"
-- "Robots-vehicules-civils NONDL"
-- "epic Robots-vehicules-civils NONDL"
-- "15mm Robots-vehicules-civils NONDL"
-- "28mm Robots-vehicules-civils NONDL"
-- "AM Robots-vehicules-civils NONDL"
-- "SFDIV Robots-vehicules-civils NONDL"
-- "ORKS Robots-vehicules-civils NONDL"
 - "SUP"
 - "epic SUP"
 - "15mm SUP"
@@ -127,18 +98,12 @@ tags:
 - "AM Robots-vehicules-civils SUP"
 - "SFDIV Robots-vehicules-civils SUP"
 - "ORKS Robots-vehicules-civils SUP"
-- "NONDL SUP"
-- "epic NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "AM NONDL SUP"
-- "SFDIV NONDL SUP"
-- "ORKS NONDL SUP"
-- "Robots-vehicules-civils NONDL SUP"
 
 ---
 
 ![](<thumbs_-_lancet-droid-freebie_-_Images_1.avif> "thumbs_-_lancet-droid-freebie_-_Images_1.avif")
+
+  ![](<thumbs_-_lancet-droid-freebie_-_ImagesSTL_1.avif> "thumbs_-_lancet-droid-freebie_-_ImagesSTL_1.avif")
 
   
 
@@ -155,7 +120,7 @@ Collections :
 
 Collections pour tags :
 
-- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils NONDL SUP
+- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils  SUP
 
 
 Description :
@@ -169,7 +134,18 @@ If you like what you've printed, why not join our Tribe for even more awesome mo
 Justification du tag SUP :
 
 This is a sample from the Lancet Droid kit from June 2022's release. Includes the parts shown in the image. All parts are presupported and also include the Lychee files as is the norm for our subscribers!
-
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Arm_1_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Jumppack_Thruster_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Lancet_Head_1_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Lancet_Torso_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Leg_1-L_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Leg_1-R_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Leg_Armor_1_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Support_Target_Lock_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Top_Weapon_Mount_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Waist_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Weapon_Burstcannon_lys_.jpg
+ImagesSTL_-_Lancet_Droid_Freebie_zip_unpack_Lancet_Droid_Freebie_Lychee_Files_Weapon_Missile_Pod_lys_.jpg
 
 
 
