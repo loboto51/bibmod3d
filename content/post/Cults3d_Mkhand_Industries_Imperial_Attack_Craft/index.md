@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Mkhand_Industries > Imperial_Attack_Craft [non dl]"
+title: "[GRATUIT] Cults3d > Mkhand_Industries > Imperial_Attack_Craft [dl]"
 date: "2019-06-21T13:40:10Z"
 toc: true
 image: "thumbs_-_imperial-attack-craft_-_Images_1.avif"
@@ -13,13 +13,6 @@ tags:
 - "bfg Flotte"
 - "IMP Flotte"
 - "bfg IMP Flotte"
-- "NONDL"
-- "bfg NONDL"
-- "IMP NONDL"
-- "bfg IMP NONDL"
-- "Flotte NONDL"
-- "bfg Flotte NONDL"
-- "IMP Flotte NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "IMP NONSUP"
@@ -27,10 +20,6 @@ tags:
 - "Flotte NONSUP"
 - "bfg Flotte NONSUP"
 - "IMP Flotte NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "IMP NONDL NONSUP"
-- "Flotte NONDL NONSUP"
 - "bfg"
 - "IMP"
 - "bfg IMP"
@@ -38,13 +27,6 @@ tags:
 - "bfg Flottes-civiles-inquisition-vaisseaux-de-support"
 - "IMP Flottes-civiles-inquisition-vaisseaux-de-support"
 - "bfg IMP Flottes-civiles-inquisition-vaisseaux-de-support"
-- "NONDL"
-- "bfg NONDL"
-- "IMP NONDL"
-- "bfg IMP NONDL"
-- "Flottes-civiles-inquisition-vaisseaux-de-support NONDL"
-- "bfg Flottes-civiles-inquisition-vaisseaux-de-support NONDL"
-- "IMP Flottes-civiles-inquisition-vaisseaux-de-support NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "IMP NONSUP"
@@ -52,14 +34,12 @@ tags:
 - "Flottes-civiles-inquisition-vaisseaux-de-support NONSUP"
 - "bfg Flottes-civiles-inquisition-vaisseaux-de-support NONSUP"
 - "IMP Flottes-civiles-inquisition-vaisseaux-de-support NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "IMP NONDL NONSUP"
-- "Flottes-civiles-inquisition-vaisseaux-de-support NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_imperial-attack-craft_-_Images_1.avif> "thumbs_-_imperial-attack-craft_-_Images_1.avif")
+
+  ![](<thumbs_-_imperial-attack-craft_-_ImagesSTL_1.avif> "thumbs_-_imperial-attack-craft_-_ImagesSTL_1.avif")
 
   
 
@@ -77,8 +57,8 @@ Collections :
 
 Collections pour tags :
 
-- bfg IMP Flotte NONDL NONSUP
-- bfg IMP Flottes-civiles-inquisition-vaisseaux-de-support NONDL NONSUP
+- bfg IMP Flotte  NONSUP
+- bfg IMP Flottes-civiles-inquisition-vaisseaux-de-support  NONSUP
 
 
 Description :

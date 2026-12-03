@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Mkhand_Industries > Mechanicus_Cruisers [non dl]"
+title: "[GRATUIT] Cults3d > Mkhand_Industries > Mechanicus_Cruisers [dl]"
 date: "2019-06-21T13:40:05Z"
 toc: true
 image: "thumbs_-_mechanicus-cruisers_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "AM Flotte"
 - "bfg AM Flotte"
 - "IMP AM Flotte"
-- "NONDL"
-- "bfg NONDL"
-- "IMP NONDL"
-- "bfg IMP NONDL"
-- "AM NONDL"
-- "bfg AM NONDL"
-- "IMP AM NONDL"
-- "Flotte NONDL"
-- "bfg Flotte NONDL"
-- "IMP Flotte NONDL"
-- "AM Flotte NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "IMP NONSUP"
@@ -42,15 +31,12 @@ tags:
 - "bfg Flotte NONSUP"
 - "IMP Flotte NONSUP"
 - "AM Flotte NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "IMP NONDL NONSUP"
-- "AM NONDL NONSUP"
-- "Flotte NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_mechanicus-cruisers_-_Images_1.avif> "thumbs_-_mechanicus-cruisers_-_Images_1.avif")
+
+  ![](<thumbs_-_mechanicus-cruisers_-_ImagesSTL_1.avif> "thumbs_-_mechanicus-cruisers_-_ImagesSTL_1.avif")
 
   
 
@@ -67,7 +53,7 @@ Collections :
 
 Collections pour tags :
 
-- bfg IMP AM Flotte NONDL NONSUP
+- bfg IMP AM Flotte  NONSUP
 
 
 Description :

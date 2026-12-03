@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Mkhand_Industries > Imperial_Frigates_v4 [non dl]"
+title: "[GRATUIT] Cults3d > Mkhand_Industries > Imperial_Frigates_v4 [dl]"
 date: "2019-06-21T13:39:54Z"
 toc: true
 image: "thumbs_-_imperial-frigates-v4_-_Images_1.avif"
@@ -13,13 +13,6 @@ tags:
 - "bfg Flotte"
 - "IMP Flotte"
 - "bfg IMP Flotte"
-- "NONDL"
-- "bfg NONDL"
-- "IMP NONDL"
-- "bfg IMP NONDL"
-- "Flotte NONDL"
-- "bfg Flotte NONDL"
-- "IMP Flotte NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "IMP NONSUP"
@@ -27,14 +20,12 @@ tags:
 - "Flotte NONSUP"
 - "bfg Flotte NONSUP"
 - "IMP Flotte NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "IMP NONDL NONSUP"
-- "Flotte NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_imperial-frigates-v4_-_Images_1.avif> "thumbs_-_imperial-frigates-v4_-_Images_1.avif")
+
+  ![](<thumbs_-_imperial-frigates-v4_-_ImagesSTL_1.avif> "thumbs_-_imperial-frigates-v4_-_ImagesSTL_1.avif")
 
   
 
@@ -51,7 +42,7 @@ Collections :
 
 Collections pour tags :
 
-- bfg IMP Flotte NONDL NONSUP
+- bfg IMP Flotte  NONSUP
 
 
 Description :

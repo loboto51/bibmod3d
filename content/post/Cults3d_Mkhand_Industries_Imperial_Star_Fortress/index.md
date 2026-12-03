@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Mkhand_Industries > Imperial_Star_Fortress [non dl]"
+title: "[GRATUIT] Cults3d > Mkhand_Industries > Imperial_Star_Fortress [dl]"
 date: "2019-06-21T13:38:42Z"
 toc: true
 image: "thumbs_-_imperial-star-fortress_-_Images_1.avif"
@@ -13,13 +13,6 @@ tags:
 - "bfg Planètes-et-stations-spatiales"
 - "decors Planètes-et-stations-spatiales"
 - "bfg decors Planètes-et-stations-spatiales"
-- "NONDL"
-- "bfg NONDL"
-- "decors NONDL"
-- "bfg decors NONDL"
-- "Planètes-et-stations-spatiales NONDL"
-- "bfg Planètes-et-stations-spatiales NONDL"
-- "decors Planètes-et-stations-spatiales NONDL"
 - "SUP"
 - "bfg SUP"
 - "decors SUP"
@@ -27,14 +20,12 @@ tags:
 - "Planètes-et-stations-spatiales SUP"
 - "bfg Planètes-et-stations-spatiales SUP"
 - "decors Planètes-et-stations-spatiales SUP"
-- "NONDL SUP"
-- "bfg NONDL SUP"
-- "decors NONDL SUP"
-- "Planètes-et-stations-spatiales NONDL SUP"
 
 ---
 
 ![](<thumbs_-_imperial-star-fortress_-_Images_1.avif> "thumbs_-_imperial-star-fortress_-_Images_1.avif")
+
+  ![](<thumbs_-_imperial-star-fortress_-_ImagesSTL_1.avif> "thumbs_-_imperial-star-fortress_-_ImagesSTL_1.avif")
 
   
 
@@ -51,7 +42,7 @@ Collections :
 
 Collections pour tags :
 
-- bfg decors Planètes-et-stations-spatiales NONDL SUP
+- bfg decors Planètes-et-stations-spatiales  SUP
 
 
 Description :
