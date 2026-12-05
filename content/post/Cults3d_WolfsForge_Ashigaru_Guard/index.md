@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > WolfsForge > Ashigaru_Guard [non dl]"
+title: "[GRATUIT] Cults3d > WolfsForge > Ashigaru_Guard [dl]"
 date: "2024-04-25T14:42:04Z"
 toc: true
 image: "thumbs_-_ashigaru-guard_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "HUMAINS Humains-divers-pour-kitbash"
 - "15mm HUMAINS Humains-divers-pour-kitbash"
 - "28mm HUMAINS Humains-divers-pour-kitbash"
-- "NONDL"
-- "15mm NONDL"
-- "28mm NONDL"
-- "15mm 28mm NONDL"
-- "HUMAINS NONDL"
-- "15mm HUMAINS NONDL"
-- "28mm HUMAINS NONDL"
-- "Humains-divers-pour-kitbash NONDL"
-- "15mm Humains-divers-pour-kitbash NONDL"
-- "28mm Humains-divers-pour-kitbash NONDL"
-- "HUMAINS Humains-divers-pour-kitbash NONDL"
 - "NONSUP"
 - "15mm NONSUP"
 - "28mm NONSUP"
@@ -42,15 +31,12 @@ tags:
 - "15mm Humains-divers-pour-kitbash NONSUP"
 - "28mm Humains-divers-pour-kitbash NONSUP"
 - "HUMAINS Humains-divers-pour-kitbash NONSUP"
-- "NONDL NONSUP"
-- "15mm NONDL NONSUP"
-- "28mm NONDL NONSUP"
-- "HUMAINS NONDL NONSUP"
-- "Humains-divers-pour-kitbash NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_ashigaru-guard_-_Images_1.avif> "thumbs_-_ashigaru-guard_-_Images_1.avif")
+
+  ![](<thumbs_-_ashigaru-guard_-_ImagesSTL_1.avif> "thumbs_-_ashigaru-guard_-_ImagesSTL_1.avif")
 
   
 
@@ -67,7 +53,7 @@ Collections :
 
 Collections pour tags :
 
-- 15mm 28mm HUMAINS Humains-divers-pour-kitbash NONDL NONSUP
+- 15mm 28mm HUMAINS Humains-divers-pour-kitbash  NONSUP
 
 
 Description :

@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Thingiverse > vb2341 > Manly_Waifu_Pillow_Armor__Bloody_Angels_Nipple_torso_ [non dl]"
+title: "[GRATUIT] Thingiverse > vb2341 > Manly_Waifu_Pillow_Armor__Bloody_Angels_Nipple_torso_ [dl]"
 date: "2020-03-21T03:38:29+00:00"
 toc: true
 image: "thumbs_-_4234080_-_Images_1.avif"
@@ -9,21 +9,16 @@ tags:
 - "28mm"
 - "SMI"
 - "28mm SMI"
-- "NONDL"
-- "28mm NONDL"
-- "SMI NONDL"
-- "28mm SMI NONDL"
 - "NONSUP"
 - "28mm NONSUP"
 - "SMI NONSUP"
 - "28mm SMI NONSUP"
-- "NONDL NONSUP"
-- "28mm NONDL NONSUP"
-- "SMI NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_4234080_-_Images_1.avif> "thumbs_-_4234080_-_Images_1.avif")
+
+  ![](<thumbs_-_4234080_-_ImagesSTL_1.avif> "thumbs_-_4234080_-_ImagesSTL_1.avif")
 
   ![](<thumbs_-_4234080_-_Makes_1.avif> "thumbs_-_4234080_-_Makes_1.avif")
 
@@ -42,7 +37,7 @@ Collections :
 
 Collections pour tags :
 
-- 28mm SMI NONDL NONSUP
+- 28mm SMI  NONSUP
 
 
 Description :
