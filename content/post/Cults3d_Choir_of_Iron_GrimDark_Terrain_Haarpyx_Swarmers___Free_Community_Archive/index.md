@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Choir_of_Iron > GrimDark_Terrain_Haarpyx_Swarmers___Free_Community_Archive [non dl]"
+title: "[GRATUIT] Cults3d > Choir_of_Iron > GrimDark_Terrain_Haarpyx_Swarmers___Free_Community_Archive [dl]"
 date: "2026-11-22T03:03:03Z"
 toc: true
 image: "thumbs_-_grimdark-terrain-haarpyx-swarmers-free-community-archive_-_Images_1.avif"
@@ -69,35 +69,6 @@ tags:
 - "28mm ORKS Robots-vehicules-civils"
 - "AM ORKS Robots-vehicules-civils"
 - "SFDIV ORKS Robots-vehicules-civils"
-- "NONDL"
-- "epic NONDL"
-- "15mm NONDL"
-- "epic 15mm NONDL"
-- "28mm NONDL"
-- "epic 28mm NONDL"
-- "15mm 28mm NONDL"
-- "AM NONDL"
-- "epic AM NONDL"
-- "15mm AM NONDL"
-- "28mm AM NONDL"
-- "SFDIV NONDL"
-- "epic SFDIV NONDL"
-- "15mm SFDIV NONDL"
-- "28mm SFDIV NONDL"
-- "AM SFDIV NONDL"
-- "ORKS NONDL"
-- "epic ORKS NONDL"
-- "15mm ORKS NONDL"
-- "28mm ORKS NONDL"
-- "AM ORKS NONDL"
-- "SFDIV ORKS NONDL"
-- "Robots-vehicules-civils NONDL"
-- "epic Robots-vehicules-civils NONDL"
-- "15mm Robots-vehicules-civils NONDL"
-- "28mm Robots-vehicules-civils NONDL"
-- "AM Robots-vehicules-civils NONDL"
-- "SFDIV Robots-vehicules-civils NONDL"
-- "ORKS Robots-vehicules-civils NONDL"
 - "SUP"
 - "epic SUP"
 - "15mm SUP"
@@ -127,14 +98,6 @@ tags:
 - "AM Robots-vehicules-civils SUP"
 - "SFDIV Robots-vehicules-civils SUP"
 - "ORKS Robots-vehicules-civils SUP"
-- "NONDL SUP"
-- "epic NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "AM NONDL SUP"
-- "SFDIV NONDL SUP"
-- "ORKS NONDL SUP"
-- "Robots-vehicules-civils NONDL SUP"
 - "epic"
 - "infanterie"
 - "epic infanterie"
@@ -149,17 +112,6 @@ tags:
 - "AMC Amc-drones-harpax-etc"
 - "epic AMC Amc-drones-harpax-etc"
 - "infanterie AMC Amc-drones-harpax-etc"
-- "NONDL"
-- "epic NONDL"
-- "infanterie NONDL"
-- "epic infanterie NONDL"
-- "AMC NONDL"
-- "epic AMC NONDL"
-- "infanterie AMC NONDL"
-- "Amc-drones-harpax-etc NONDL"
-- "epic Amc-drones-harpax-etc NONDL"
-- "infanterie Amc-drones-harpax-etc NONDL"
-- "AMC Amc-drones-harpax-etc NONDL"
 - "SUP"
 - "epic SUP"
 - "infanterie SUP"
@@ -171,15 +123,12 @@ tags:
 - "epic Amc-drones-harpax-etc SUP"
 - "infanterie Amc-drones-harpax-etc SUP"
 - "AMC Amc-drones-harpax-etc SUP"
-- "NONDL SUP"
-- "epic NONDL SUP"
-- "infanterie NONDL SUP"
-- "AMC NONDL SUP"
-- "Amc-drones-harpax-etc NONDL SUP"
 
 ---
 
 ![](<thumbs_-_grimdark-terrain-haarpyx-swarmers-free-community-archive_-_Images_1.avif> "thumbs_-_grimdark-terrain-haarpyx-swarmers-free-community-archive_-_Images_1.avif")
+
+  ![](<thumbs_-_grimdark-terrain-haarpyx-swarmers-free-community-archive_-_ImagesSTL_1.avif> "thumbs_-_grimdark-terrain-haarpyx-swarmers-free-community-archive_-_ImagesSTL_1.avif")
 
   
 
@@ -197,8 +146,8 @@ Collections :
 
 Collections pour tags :
 
-- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils NONDL SUP
-- epic infanterie AMC Amc-drones-harpax-etc NONDL SUP
+- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils  SUP
+- epic infanterie AMC Amc-drones-harpax-etc  SUP
 
 
 Description :
@@ -236,7 +185,9 @@ If GrimDark Terrain / BroncoFish returns, we will coordinate with him regarding 
 Justification du tag SUP :
 
 - **STLS:** 12 distinct STL files associated with 6 recorded component codes. Standard, supported and revision files may be alternatives.
-
+ImagesSTL_-_Haarpyx_Swarmers_-_GDT_Archive_zip_unpack_Haarpyx_Swarmers_STLS_OM-439_Olympus_Mons_-_Haarpyx_Swarmer_2_SUP_chitubox_stl_.jpg
+ImagesSTL_-_Haarpyx_Swarmers_-_GDT_Archive_zip_unpack_Haarpyx_Swarmers_STLS_OM-440_Olympus_Mons_-_Haarpyx_Swarmer_3_SUP_chitubox_stl_.jpg
+ImagesSTL_-_Haarpyx_Swarmers_-_GDT_Archive_zip_unpack_Haarpyx_Swarmers_STLS_OM-442_Olympus_Mons_-_Haarpyx_Swarmer_5_SUP_chitubox_stl_.jpg
 
 
 

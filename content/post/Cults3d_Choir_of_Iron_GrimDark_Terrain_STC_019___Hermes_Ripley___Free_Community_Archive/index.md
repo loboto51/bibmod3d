@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Choir_of_Iron > GrimDark_Terrain_STC_019___Hermes_Ripley___Free_Community_Archive [non dl]"
+title: "[GRATUIT] Cults3d > Choir_of_Iron > GrimDark_Terrain_STC_019___Hermes_Ripley___Free_Community_Archive [dl]"
 date: "2026-11-22T03:07:05Z"
 toc: true
 image: "thumbs_-_grimdark-terrain-stc-019-hermes-ripley-free-community-archive_-_Images_1.avif"
@@ -69,35 +69,6 @@ tags:
 - "28mm ORKS Robots-vehicules-civils"
 - "AM ORKS Robots-vehicules-civils"
 - "SFDIV ORKS Robots-vehicules-civils"
-- "NONDL"
-- "epic NONDL"
-- "15mm NONDL"
-- "epic 15mm NONDL"
-- "28mm NONDL"
-- "epic 28mm NONDL"
-- "15mm 28mm NONDL"
-- "AM NONDL"
-- "epic AM NONDL"
-- "15mm AM NONDL"
-- "28mm AM NONDL"
-- "SFDIV NONDL"
-- "epic SFDIV NONDL"
-- "15mm SFDIV NONDL"
-- "28mm SFDIV NONDL"
-- "AM SFDIV NONDL"
-- "ORKS NONDL"
-- "epic ORKS NONDL"
-- "15mm ORKS NONDL"
-- "28mm ORKS NONDL"
-- "AM ORKS NONDL"
-- "SFDIV ORKS NONDL"
-- "Robots-vehicules-civils NONDL"
-- "epic Robots-vehicules-civils NONDL"
-- "15mm Robots-vehicules-civils NONDL"
-- "28mm Robots-vehicules-civils NONDL"
-- "AM Robots-vehicules-civils NONDL"
-- "SFDIV Robots-vehicules-civils NONDL"
-- "ORKS Robots-vehicules-civils NONDL"
 - "SUP"
 - "epic SUP"
 - "15mm SUP"
@@ -127,18 +98,12 @@ tags:
 - "AM Robots-vehicules-civils SUP"
 - "SFDIV Robots-vehicules-civils SUP"
 - "ORKS Robots-vehicules-civils SUP"
-- "NONDL SUP"
-- "epic NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "AM NONDL SUP"
-- "SFDIV NONDL SUP"
-- "ORKS NONDL SUP"
-- "Robots-vehicules-civils NONDL SUP"
 
 ---
 
 ![](<thumbs_-_grimdark-terrain-stc-019-hermes-ripley-free-community-archive_-_Images_1.avif> "thumbs_-_grimdark-terrain-stc-019-hermes-ripley-free-community-archive_-_Images_1.avif")
+
+  ![](<thumbs_-_grimdark-terrain-stc-019-hermes-ripley-free-community-archive_-_ImagesSTL_1.avif> "thumbs_-_grimdark-terrain-stc-019-hermes-ripley-free-community-archive_-_ImagesSTL_1.avif")
 
   
 
@@ -155,7 +120,7 @@ Collections :
 
 Collections pour tags :
 
-- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils NONDL SUP
+- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils  SUP
 
 
 Description :
@@ -197,7 +162,25 @@ If GrimDark Terrain / BroncoFish returns, we will coordinate with him regarding 
 Justification du tag SUP :
 
 - **STLS:** 38 distinct STL files associated with 18 recorded component codes. Standard, supported and revision files may be alternatives.
-
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_AG-063_Argos_-_Pavaise_VS_Projector_Coils_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_MT-005_Mytilene_-_Tech_Emplacements_Spotlight_SUP_Variant_2_X2_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_MT-005_Mytilene_-_Tech_Emplacements_Spotlight_SUP_X2_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-021_Hermes_-_Foot_1_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-022_Hermes_-_Foot_2_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-023_Hermes_-_Foot_3_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-024_Hermes_-_Leg_1_L_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-028_Hermes_-_Leg_5_L_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-029_Hermes_-_Leg_1_R_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-033_Hermes_-_Leg_5_R_SUP_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-034_Hermes_-_Aft_Plate_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-035_Hermes_-_Madible_Joint_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-036_Hermes_-_Torso_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-037_Hermes_-_Exhausts_L_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-038_Hermes_-_Exhausts_R_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-040_Hermes_-_Counter_Weight_Module_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-042_Hermes_-_Lifter_Arm_L_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-043_Hermes_-_Lifter_Arm_R_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-019_-_Hermes_Ripley_-_GDT_Archive_zip_unpack_STC-019_-_Hermes_Ripley_STLS_VH-044_Hermes_-_Open_Lifter_Fork_SUP_X1_stl_.jpg
 
 
 

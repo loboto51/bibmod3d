@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Choir_of_Iron > GrimDark_Terrain_STC_042___GrimDark_Firetruck___Free_Community_Archive [non dl]"
+title: "[GRATUIT] Cults3d > Choir_of_Iron > GrimDark_Terrain_STC_042___GrimDark_Firetruck___Free_Community_Archive [dl]"
 date: "2026-11-22T02:59:08Z"
 toc: true
 image: "thumbs_-_grimdark-terrain-stc-042-grimdark-firetruck-free-community-archive_-_Images_1.avif"
@@ -69,35 +69,6 @@ tags:
 - "28mm ORKS Robots-vehicules-civils"
 - "AM ORKS Robots-vehicules-civils"
 - "SFDIV ORKS Robots-vehicules-civils"
-- "NONDL"
-- "epic NONDL"
-- "15mm NONDL"
-- "epic 15mm NONDL"
-- "28mm NONDL"
-- "epic 28mm NONDL"
-- "15mm 28mm NONDL"
-- "AM NONDL"
-- "epic AM NONDL"
-- "15mm AM NONDL"
-- "28mm AM NONDL"
-- "SFDIV NONDL"
-- "epic SFDIV NONDL"
-- "15mm SFDIV NONDL"
-- "28mm SFDIV NONDL"
-- "AM SFDIV NONDL"
-- "ORKS NONDL"
-- "epic ORKS NONDL"
-- "15mm ORKS NONDL"
-- "28mm ORKS NONDL"
-- "AM ORKS NONDL"
-- "SFDIV ORKS NONDL"
-- "Robots-vehicules-civils NONDL"
-- "epic Robots-vehicules-civils NONDL"
-- "15mm Robots-vehicules-civils NONDL"
-- "28mm Robots-vehicules-civils NONDL"
-- "AM Robots-vehicules-civils NONDL"
-- "SFDIV Robots-vehicules-civils NONDL"
-- "ORKS Robots-vehicules-civils NONDL"
 - "SUP"
 - "epic SUP"
 - "15mm SUP"
@@ -127,14 +98,6 @@ tags:
 - "AM Robots-vehicules-civils SUP"
 - "SFDIV Robots-vehicules-civils SUP"
 - "ORKS Robots-vehicules-civils SUP"
-- "NONDL SUP"
-- "epic NONDL SUP"
-- "15mm NONDL SUP"
-- "28mm NONDL SUP"
-- "AM NONDL SUP"
-- "SFDIV NONDL SUP"
-- "ORKS NONDL SUP"
-- "Robots-vehicules-civils NONDL SUP"
 - "epic"
 - "vehicules"
 - "epic vehicules"
@@ -149,17 +112,6 @@ tags:
 - "IMP Imp-vehicules-civils"
 - "epic IMP Imp-vehicules-civils"
 - "vehicules IMP Imp-vehicules-civils"
-- "NONDL"
-- "epic NONDL"
-- "vehicules NONDL"
-- "epic vehicules NONDL"
-- "IMP NONDL"
-- "epic IMP NONDL"
-- "vehicules IMP NONDL"
-- "Imp-vehicules-civils NONDL"
-- "epic Imp-vehicules-civils NONDL"
-- "vehicules Imp-vehicules-civils NONDL"
-- "IMP Imp-vehicules-civils NONDL"
 - "SUP"
 - "epic SUP"
 - "vehicules SUP"
@@ -171,15 +123,12 @@ tags:
 - "epic Imp-vehicules-civils SUP"
 - "vehicules Imp-vehicules-civils SUP"
 - "IMP Imp-vehicules-civils SUP"
-- "NONDL SUP"
-- "epic NONDL SUP"
-- "vehicules NONDL SUP"
-- "IMP NONDL SUP"
-- "Imp-vehicules-civils NONDL SUP"
 
 ---
 
 ![](<thumbs_-_grimdark-terrain-stc-042-grimdark-firetruck-free-community-archive_-_Images_1.avif> "thumbs_-_grimdark-terrain-stc-042-grimdark-firetruck-free-community-archive_-_Images_1.avif")
+
+  ![](<thumbs_-_grimdark-terrain-stc-042-grimdark-firetruck-free-community-archive_-_ImagesSTL_1.avif> "thumbs_-_grimdark-terrain-stc-042-grimdark-firetruck-free-community-archive_-_ImagesSTL_1.avif")
 
   
 
@@ -197,8 +146,8 @@ Collections :
 
 Collections pour tags :
 
-- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils NONDL SUP
-- epic vehicules IMP Imp-vehicules-civils NONDL SUP
+- epic 15mm 28mm AM SFDIV ORKS Robots-vehicules-civils  SUP
+- epic vehicules IMP Imp-vehicules-civils  SUP
 
 
 Description :
@@ -236,7 +185,10 @@ If GrimDark Terrain / BroncoFish returns, we will coordinate with him regarding 
 Justification du tag SUP :
 
 - **STLS:** 9 distinct STL files associated with 4 recorded component codes. Standard, supported and revision files may be alternatives.
-
+ImagesSTL_-_STC-042_-_GrimDark_Firetruck_-_GDT_Archive_zip_unpack_STC-042_-_GrimDark_Firetruck_STLS_VH-014_Vehicle_Wheel_1_SUP_X10_stl_.jpg
+ImagesSTL_-_STC-042_-_GrimDark_Firetruck_-_GDT_Archive_zip_unpack_STC-042_-_GrimDark_Firetruck_STLS_VH-018_Fire_Truck_-_Hull_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-042_-_GrimDark_Firetruck_-_GDT_Archive_zip_unpack_STC-042_-_GrimDark_Firetruck_STLS_VH-019_Fire_Truck_-_Water_Cannon_1_SUP_X1_stl_.jpg
+ImagesSTL_-_STC-042_-_GrimDark_Firetruck_-_GDT_Archive_zip_unpack_STC-042_-_GrimDark_Firetruck_STLS_VH-020_Fire_Truck_-_Water_Cannon_2_SUP_X1_stl_.jpg
 
 
 
