@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Thingiverse > mmoresco35 > Magnetized_impertial_cruisers [non dl]"
+title: "[GRATUIT] Thingiverse > mmoresco35 > Magnetized_impertial_cruisers [dl]"
 date: "2019-12-07T16:58:48+00:00"
 toc: true
 image: "thumbs_-_4028627_-_Images_1.avif"
@@ -13,13 +13,6 @@ tags:
 - "bfg Flotte"
 - "IMP Flotte"
 - "bfg IMP Flotte"
-- "NONDL"
-- "bfg NONDL"
-- "IMP NONDL"
-- "bfg IMP NONDL"
-- "Flotte NONDL"
-- "bfg Flotte NONDL"
-- "IMP Flotte NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "IMP NONSUP"
@@ -27,14 +20,12 @@ tags:
 - "Flotte NONSUP"
 - "bfg Flotte NONSUP"
 - "IMP Flotte NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "IMP NONDL NONSUP"
-- "Flotte NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_4028627_-_Images_1.avif> "thumbs_-_4028627_-_Images_1.avif")
+
+  ![](<thumbs_-_4028627_-_ImagesSTL_1.avif> "thumbs_-_4028627_-_ImagesSTL_1.avif")
 
   ![](<thumbs_-_4028627_-_Makes_1.avif> "thumbs_-_4028627_-_Makes_1.avif")
 
@@ -53,7 +44,7 @@ Collections :
 
 Collections pour tags :
 
-- bfg IMP Flotte NONDL NONSUP
+- bfg IMP Flotte  NONSUP
 
 
 Description :

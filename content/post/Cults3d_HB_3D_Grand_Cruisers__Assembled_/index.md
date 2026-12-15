@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > HB_3D > Grand_Cruisers__Assembled_ [non dl]"
+title: "[GRATUIT] Cults3d > HB_3D > Grand_Cruisers__Assembled_ [dl]"
 date: "2021-01-06T12:54:29Z"
 toc: true
 image: "thumbs_-_grand-cruisers-assembled_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "SMC Flotte"
 - "bfg SMC Flotte"
 - "CHAOS SMC Flotte"
-- "NONDL"
-- "bfg NONDL"
-- "CHAOS NONDL"
-- "bfg CHAOS NONDL"
-- "SMC NONDL"
-- "bfg SMC NONDL"
-- "CHAOS SMC NONDL"
-- "Flotte NONDL"
-- "bfg Flotte NONDL"
-- "CHAOS Flotte NONDL"
-- "SMC Flotte NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "CHAOS NONSUP"
@@ -42,11 +31,6 @@ tags:
 - "bfg Flotte NONSUP"
 - "CHAOS Flotte NONSUP"
 - "SMC Flotte NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "CHAOS NONDL NONSUP"
-- "SMC NONDL NONSUP"
-- "Flotte NONDL NONSUP"
 - "bfg"
 - "IMP"
 - "bfg IMP"
@@ -54,13 +38,6 @@ tags:
 - "bfg Flotte"
 - "IMP Flotte"
 - "bfg IMP Flotte"
-- "NONDL"
-- "bfg NONDL"
-- "IMP NONDL"
-- "bfg IMP NONDL"
-- "Flotte NONDL"
-- "bfg Flotte NONDL"
-- "IMP Flotte NONDL"
 - "NONSUP"
 - "bfg NONSUP"
 - "IMP NONSUP"
@@ -68,14 +45,12 @@ tags:
 - "Flotte NONSUP"
 - "bfg Flotte NONSUP"
 - "IMP Flotte NONSUP"
-- "NONDL NONSUP"
-- "bfg NONDL NONSUP"
-- "IMP NONDL NONSUP"
-- "Flotte NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_grand-cruisers-assembled_-_Images_1.avif> "thumbs_-_grand-cruisers-assembled_-_Images_1.avif")
+
+  ![](<thumbs_-_grand-cruisers-assembled_-_ImagesSTL_1.avif> "thumbs_-_grand-cruisers-assembled_-_ImagesSTL_1.avif")
 
   ![](<thumbs_-_grand-cruisers-assembled_-_Makes_1.avif> "thumbs_-_grand-cruisers-assembled_-_Makes_1.avif")
 
@@ -95,8 +70,8 @@ Collections :
 
 Collections pour tags :
 
-- bfg CHAOS SMC Flotte NONDL NONSUP
-- bfg IMP Flotte NONDL NONSUP
+- bfg CHAOS SMC Flotte  NONSUP
+- bfg IMP Flotte  NONSUP
 
 
 Description :
