@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > Ohza7ooy > Itsy_Bitsy_Teeny_Tiny_2PI_KV128_Philosophical_Warrior [non dl]"
+title: "[GRATUIT] Cults3d > Ohza7ooy > Itsy_Bitsy_Teeny_Tiny_2PI_KV128_Philosophical_Warrior [dl]"
 date: "2026-12-21T00:21:38Z"
 toc: true
 image: "thumbs_-_itsy-bitsy-teeny-tiny-2pi-kv128-philosophical-warrior_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "TAU Tau-chevaliers"
 - "epic TAU Tau-chevaliers"
 - "chevaliers TAU Tau-chevaliers"
-- "NONDL"
-- "epic NONDL"
-- "chevaliers NONDL"
-- "epic chevaliers NONDL"
-- "TAU NONDL"
-- "epic TAU NONDL"
-- "chevaliers TAU NONDL"
-- "Tau-chevaliers NONDL"
-- "epic Tau-chevaliers NONDL"
-- "chevaliers Tau-chevaliers NONDL"
-- "TAU Tau-chevaliers NONDL"
 - "NONSUP"
 - "epic NONSUP"
 - "chevaliers NONSUP"
@@ -42,15 +31,12 @@ tags:
 - "epic Tau-chevaliers NONSUP"
 - "chevaliers Tau-chevaliers NONSUP"
 - "TAU Tau-chevaliers NONSUP"
-- "NONDL NONSUP"
-- "epic NONDL NONSUP"
-- "chevaliers NONDL NONSUP"
-- "TAU NONDL NONSUP"
-- "Tau-chevaliers NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_itsy-bitsy-teeny-tiny-2pi-kv128-philosophical-warrior_-_Images_1.avif> "thumbs_-_itsy-bitsy-teeny-tiny-2pi-kv128-philosophical-warrior_-_Images_1.avif")
+
+  ![](<thumbs_-_itsy-bitsy-teeny-tiny-2pi-kv128-philosophical-warrior_-_ImagesSTL_1.avif> "thumbs_-_itsy-bitsy-teeny-tiny-2pi-kv128-philosophical-warrior_-_ImagesSTL_1.avif")
 
   
 
@@ -67,7 +53,7 @@ Collections :
 
 Collections pour tags :
 
-- epic chevaliers TAU Tau-chevaliers NONDL NONSUP
+- epic chevaliers TAU Tau-chevaliers  NONSUP
 
 
 Description :
