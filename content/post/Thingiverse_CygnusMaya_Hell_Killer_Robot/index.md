@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Thingiverse > CygnusMaya > Hell_Killer_Robot [non dl]"
+title: "[GRATUIT] Thingiverse > CygnusMaya > Hell_Killer_Robot [dl]"
 date: "2020-09-29T23:16:49+00:00"
 toc: true
 image: "thumbs_-_4610702_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "CHAOS Chaos-decimators"
 - "epic CHAOS Chaos-decimators"
 - "marcheurs CHAOS Chaos-decimators"
-- "NONDL"
-- "epic NONDL"
-- "marcheurs NONDL"
-- "epic marcheurs NONDL"
-- "CHAOS NONDL"
-- "epic CHAOS NONDL"
-- "marcheurs CHAOS NONDL"
-- "Chaos-decimators NONDL"
-- "epic Chaos-decimators NONDL"
-- "marcheurs Chaos-decimators NONDL"
-- "CHAOS Chaos-decimators NONDL"
 - "NONSUP"
 - "epic NONSUP"
 - "marcheurs NONSUP"
@@ -42,15 +31,12 @@ tags:
 - "epic Chaos-decimators NONSUP"
 - "marcheurs Chaos-decimators NONSUP"
 - "CHAOS Chaos-decimators NONSUP"
-- "NONDL NONSUP"
-- "epic NONDL NONSUP"
-- "marcheurs NONDL NONSUP"
-- "CHAOS NONDL NONSUP"
-- "Chaos-decimators NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_4610702_-_Images_1.avif> "thumbs_-_4610702_-_Images_1.avif")
+
+  ![](<thumbs_-_4610702_-_ImagesSTL_1.avif> "thumbs_-_4610702_-_ImagesSTL_1.avif")
 
   
 
@@ -67,7 +53,7 @@ Collections :
 
 Collections pour tags :
 
-- epic marcheurs CHAOS Chaos-decimators NONDL NONSUP
+- epic marcheurs CHAOS Chaos-decimators  NONSUP
 
 
 Description :

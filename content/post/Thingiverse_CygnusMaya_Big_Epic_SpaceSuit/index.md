@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Thingiverse > CygnusMaya > Big_Epic_SpaceSuit [non dl]"
+title: "[GRATUIT] Thingiverse > CygnusMaya > Big_Epic_SpaceSuit [dl]"
 date: "2020-02-21T20:29:49+00:00"
 toc: true
 image: "thumbs_-_4175734_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "TAU Tau-KX139"
 - "epic TAU Tau-KX139"
 - "titans TAU Tau-KX139"
-- "NONDL"
-- "epic NONDL"
-- "titans NONDL"
-- "epic titans NONDL"
-- "TAU NONDL"
-- "epic TAU NONDL"
-- "titans TAU NONDL"
-- "Tau-KX139 NONDL"
-- "epic Tau-KX139 NONDL"
-- "titans Tau-KX139 NONDL"
-- "TAU Tau-KX139 NONDL"
 - "NONSUP"
 - "epic NONSUP"
 - "titans NONSUP"
@@ -42,15 +31,12 @@ tags:
 - "epic Tau-KX139 NONSUP"
 - "titans Tau-KX139 NONSUP"
 - "TAU Tau-KX139 NONSUP"
-- "NONDL NONSUP"
-- "epic NONDL NONSUP"
-- "titans NONDL NONSUP"
-- "TAU NONDL NONSUP"
-- "Tau-KX139 NONDL NONSUP"
 
 ---
 
 ![](<thumbs_-_4175734_-_Images_1.avif> "thumbs_-_4175734_-_Images_1.avif")
+
+  ![](<thumbs_-_4175734_-_ImagesSTL_1.avif> "thumbs_-_4175734_-_ImagesSTL_1.avif")
 
   
 
@@ -67,7 +53,7 @@ Collections :
 
 Collections pour tags :
 
-- epic titans TAU Tau-KX139 NONDL NONSUP
+- epic titans TAU Tau-KX139  NONSUP
 
 
 Description :
