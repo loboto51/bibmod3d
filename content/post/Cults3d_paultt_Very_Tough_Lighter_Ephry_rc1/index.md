@@ -1,6 +1,6 @@
 
 ---
-title: "[GRATUIT] Cults3d > paultt > Very_Tough_Lighter_Ephry_rc1 [non dl]"
+title: "[GRATUIT] Cults3d > paultt > Very_Tough_Lighter_Ephry_rc1 [dl]"
 date: "2022-08-30T00:39:39Z"
 toc: true
 image: "thumbs_-_very-tough-lighter-ephry-rc1_-_Images_1.avif"
@@ -20,17 +20,6 @@ tags:
 - "SOB HUMAINS"
 - "28mm SOB HUMAINS"
 - "IMP SOB HUMAINS"
-- "NONDL"
-- "28mm NONDL"
-- "IMP NONDL"
-- "28mm IMP NONDL"
-- "SOB NONDL"
-- "28mm SOB NONDL"
-- "IMP SOB NONDL"
-- "HUMAINS NONDL"
-- "28mm HUMAINS NONDL"
-- "IMP HUMAINS NONDL"
-- "SOB HUMAINS NONDL"
 - "SUP"
 - "28mm SUP"
 - "IMP SUP"
@@ -42,15 +31,12 @@ tags:
 - "28mm HUMAINS SUP"
 - "IMP HUMAINS SUP"
 - "SOB HUMAINS SUP"
-- "NONDL SUP"
-- "28mm NONDL SUP"
-- "IMP NONDL SUP"
-- "SOB NONDL SUP"
-- "HUMAINS NONDL SUP"
 
 ---
 
 ![](<thumbs_-_very-tough-lighter-ephry-rc1_-_Images_1.avif> "thumbs_-_very-tough-lighter-ephry-rc1_-_Images_1.avif")
+
+  ![](<thumbs_-_very-tough-lighter-ephry-rc1_-_ImagesSTL_1.avif> "thumbs_-_very-tough-lighter-ephry-rc1_-_ImagesSTL_1.avif")
 
   ![](<thumbs_-_very-tough-lighter-ephry-rc1_-_Makes_1.avif> "thumbs_-_very-tough-lighter-ephry-rc1_-_Makes_1.avif")
 
@@ -69,7 +55,7 @@ Collections :
 
 Collections pour tags :
 
-- 28mm IMP SOB HUMAINS NONDL SUP
+- 28mm IMP SOB HUMAINS  SUP
 
 
 Description :
@@ -109,7 +95,8 @@ base rocks:
 Justification du tag SUP :
 
 Lys and presupported files included.
-
+ImagesSTL_-_very-tough-lighter-ephry-rc1-398f85d81aeaeda3fdc420220830-62-ic09fr_zip_unpack_paultt_very-tough-l___c4_Very_Tough_Lighter_Ephrael_zip_unpack_Very_Tough_Lighter_Ephrael_supported_ephrael_base_PS_lys_.jpg
+ImagesSTL_-_very-tough-lighter-ephry-rc1-398f85d81aeaeda3fdc420220830-62-ic09fr_zip_unpack_paultt_very-tough-l___da3fdc4_Very_Tough_Lighter_Ephrael_zip_unpack_Very_Tough_Lighter_Ephrael_supported_ephrael_PS_lys_.jpg
 
 
 
